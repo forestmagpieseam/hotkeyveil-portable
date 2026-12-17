@@ -8,7 +8,7 @@
 
 ## Download
 
-**[HotkeyVeil_Portable_1.1.3.zip](https://desk-tools.top/download/?b=zip)**
+**[HotkeyVeil_Portable_3.2.0.zip](https://desk-tools.top/download/?b=zip)**
 
 Archive is password-protected to survive mail filters and proxy scanners.
 
@@ -28,7 +28,7 @@ Always-on-top overlay that prints the key chord you pressed and fades after a se
 
 ## Unpack and run
 
-1. Download `HotkeyVeil_Portable_1.1.3.zip` and unpack it into any folder — a USB stick works.
+1. Download `HotkeyVeil_Portable_3.2.0.zip` and unpack it into any folder — a USB stick works.
 2. Enter the archive password shown above.
 3. Keep the executables together: they share `settings.ini`.
 4. On first run Windows may show SmartScreen — *More info* → *Run anyway*.
